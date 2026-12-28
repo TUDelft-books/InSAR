@@ -19,9 +19,27 @@ parts:
     - file: insar/overview.md
       sections:
       - file: insar/basics_of_interferometry.ipynb
-      - file: insar/Mathematical_model.ipynb
-      - file: insar/Phase_Unwrapping.ipynb
+      - file: insar/viewing_geometry.ipynb
+      - file: insar/delft_school.ipynb
+    - file: insar/ps/overview.md
+      sections:
+      - file: insar/ps/mathematical_model.ipynb
+      - file: insar/ps/ambiguity_time.ipynb
+      - file: insar/ps/ambiguity_space.ipynb
+      - file: insar/ps/atmosphere.ipynb
+    - file: insar/ds/overview.md
+      sections:
+      - file: insar/ds/coherence.ipynb
+      - file: insar/ds/phase_estimation.ipynb
+      - file: insar/ds/loss_of_lock.ipynb
+      - file: insar/ds/spams.ipynb
+    - file: insar/aaa.ipynb
+      sections:
       - file: insar/notebooks/is_insar_exercise.ipynb
+      # first drafts, now merged into insar/ps/mathematical_model and insar/ps/ambiguity_time + ambiguity_space:
+      # - file: insar/Mathematical_model.ipynb
+      # - file: insar/Phase_Unwrapping.ipynb
+    - file: references.md
 
   - caption: Exercises
     chapters:
