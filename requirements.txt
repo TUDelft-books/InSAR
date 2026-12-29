@@ -5,3 +5,5 @@ teachbooks # depends on jupyter-book v1
 git+https://github.com/TeachBooks/TeachBooks-Favourites
 sphinx-tudelft-theme
 sphinx-apa-references
+
+six # needed by the APA citation style of teachbooks, but not installed by it
