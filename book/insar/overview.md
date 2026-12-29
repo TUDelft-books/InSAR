@@ -2,7 +2,7 @@
 # InSAR
 
 
-Synthetic Aperture Radar (SAR) satellites provide repeat-pass, complex-valued images of the Earth's surface. SAR interferometry (InSAR) exploits the phase difference between two or more such images. Using the information that this interferometric phase holds, we can observe displacements of the Earth's surface of a few millimetres. InSAR has become a widely used for monitoring natural hazards (such as volcanic activity, earthquakes and landslides) and displacement monitoring.
+Synthetic Aperture Radar (SAR) satellites provide repeat-pass, complex-valued images of the Earth's surface. SAR interferometry (InSAR) exploits the phase difference between two or more such images. Using the information that this interferometric phase holds, we can observe displacements of the Earth's surface of a few millimetres. InSAR has become widely used for monitoring natural hazards (such as volcanic activity, earthquakes and landslides) and displacement monitoring.
 
 This part of book approaches InSAR from the tradition of mathematical geodesy at TU Delft, and therefore look at a time series of scatterers. The central idea is to treat InSAR as a **geodetic estimation problem**: every observation has a functional and a stochastic model, and every result comes with a quality description.
 
