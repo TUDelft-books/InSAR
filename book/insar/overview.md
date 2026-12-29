@@ -1,9 +1,10 @@
 (insar_overview)=
 # InSAR
 
-With radar interferometry (InSAR) we can observe displacements of the Earth's surface of a few millimetres, from a satellite at 700 km altitude. But the satellite does not measure displacement. It measures a *phase*, which is ambiguous, relative, and disturbed by the atmosphere. Going from this phase to a reliable statement such as "this dike subsides by 4 mm per year" requires a model, assumptions and quality control.
 
-This part explains how that is done in the group for Mathematical Geodesy and Radar Remote Sensing at TU Delft. The central idea is to treat InSAR as a **geodetic estimation problem**: every observation has a functional and a stochastic model, and every result comes with a quality description.
+Synthetic Aperture Radar (SAR) satellites provide repeat-pass, complex-valued images of the Earth's surface. SAR interferometry (InSAR) exploits the phase difference between two or more such images. Using the information that this interferometric phase holds, we can observe displacements of the Earth's surface of a few millimetres. InSAR has become a widely used for monitoring natural hazards (such as volcanic activity, earthquakes and landslides) and displacement monitoring.
+
+This part of book approaches InSAR from the tradition of mathematical geodesy at TU Delft, and therefore look at a time series of scatterers. The central idea is to treat InSAR as a **geodetic estimation problem**: every observation has a functional and a stochastic model, and every result comes with a quality description.
 
 ## Structure
 
